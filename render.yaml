@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: labyduel
+    runtime: python
+    plan: free
+    buildCommand: python -m pip install -r requirements.txt
+    startCommand: python server.py
+    healthCheckPath: /health
+    autoDeployTrigger: commit
