@@ -19,3 +19,12 @@
 .duel-view .foot{margin-top:4px}.duel-view .foot button{min-height:32px;padding:4px 9px}
 @media(min-height:850px){.duel-card .board{width:min(100%,calc((100dvh - 260px)/2),360px)}}
 @media(max-height:500px){.duel-card .board{width:min(100%,180px)}}
+
+/* V0.3: optional powers and clock. */
+.power-toggle{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--ink)}.power-toggle input{width:20px;min-height:20px;accent-color:var(--accent)}
+.power-choice{display:grid;gap:5px}.power-choice h3{margin-top:4px}.power-option{text-align:left;display:flex;flex-direction:column;gap:3px;padding:8px 10px}.power-option small{font-weight:400}.power-option.active{border-color:var(--accent);background:#21483f}
+.clock{font-size:23px;font-weight:850;font-variant-numeric:tabular-nums;line-height:1.05;color:var(--ink);margin:2px 0}.player.turn .clock{color:var(--accent)}.clock.urgent,.player.turn .clock.urgent{color:#fb967e}
+.power-control{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:5px}.power-control button{min-height:34px;padding:5px 12px;font-size:13px}.power-control button.active:disabled{opacity:1;border-color:#70b7ff}.own-maze.targeting{border:2px solid #bc9de9;box-shadow:0 0 0 2px #bc9de933}.own-maze.targeting [data-cell]{cursor:crosshair}.power-control small{font-size:11px;color:#d5b5ff}
+.duel-card .board{width:min(100%,max(142px,calc((100dvh - 315px)/2)),310px)}
+@media(min-height:850px){.duel-card .board{width:min(100%,calc((100dvh - 325px)/2),360px)}}
+@media(max-height:500px){.duel-card .board{width:min(100%,180px)}}
